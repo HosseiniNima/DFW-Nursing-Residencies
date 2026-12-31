@@ -1,6 +1,6 @@
 # DFW Nurse Residency Watch
 
-Looking for residency cohorts **starting August 2027 or later**. Home location: **ZIP 76131**. Last check: **Dec 31 2026 12:46 AM** (Central). Updated automatically — see [README](README.md).
+Looking for residency cohorts **starting August 2027 or later**. Home location: **ZIP 76131**. Last check: **Dec 31 2026 11:19 AM** (Central). Updated automatically — see [README](README.md).
 
 ## 🎯 Cohorts you can apply for (5)
 
@@ -14,7 +14,7 @@ Postings or announcements that mention a start date in your window, closest firs
 | 9.4 | JPS Health Network (campus not stated) | [Interviews: Week of October 4, 2027](https://jpshealthnet.org/careers/nurse-residency-application) | October 4, 2027 | 🆕 (#71) | Dec 29 2026 | `c7be2a` |
 | 9.4 | JPS Health Network (campus not stated) | [Start: February/March 2028](https://jpshealthnet.org/careers/nurse-residency-application) | March 2028 | 🆕 (#72) | Dec 29 2026 | `731999` |
 
-## ❓ Residency postings with an unclear start date (27)
+## ❓ Residency postings with an unclear start date (24)
 
 Open the link to check the cohort — these might fit.
 
@@ -25,12 +25,10 @@ Open the link to check the cohort — these might fit.
 | 9.0 | Medical City Fort Worth | [New Grad Nurse Residency HCA Healthcare - Fort Worth, TX](https://dejobs.org/fort-worth-tx/new-grad-nurse-residency/0A9FEC05A35645D3816802BF213F5407/job/) |  | 🆕 (#55) | Dec 29 2026 | `c16fca` |
 | 9.0 | Medical City Fort Worth | [New Grad Nurse Residency HCA Healthcare - Fort Worth, TX](https://dejobs.org/fort-worth-tx/new-grad-nurse-residency/5BE66B73926C46D0B79F25F845A8565B/job/) |  | 🆕 (#56) | Dec 29 2026 | `9f3694` |
 | 9.0 | Medical City Fort Worth | [New Grad Nurse Residency HCA Healthcare - Fort Worth, TX](https://dejobs.org/fort-worth-tx/new-grad-nurse-residency/0A9FEC05A35645D3816802BF213F5407/job/) |  | 🆕 (#67) | Dec 29 2026 | `c16fca` |
-| 9.0 | Medical City Fort Worth | [New Grad Nurse Residency Fort Worth, TX](https://hcahealthcare.dejobs.org/fort-worth-tx/new-grad-nurse-residency/0A9FEC05A35645D3816802BF213F5407/job/) |  | 🆕 | Dec 31 2026 | `4c6191` |
+| 9.0 | Medical City Fort Worth | [New Grad Nurse Residency Fort Worth, TX](https://hcahealthcare.dejobs.org/fort-worth-tx/new-grad-nurse-residency/0A9FEC05A35645D3816802BF213F5407/job/) |  | 🆕 (#73) | Dec 31 2026 | `4c6191` |
 | 17.1 | Medical City Arlington | [New Grad Nurse Residency Arlington, TX](https://hcahealthcare.dejobs.org/arlington-tx/new-grad-nurse-residency/BAF740E09E7444F3BAB71E434242C2A7/job/) |  | 🆕 (#49) | Dec 29 2026 | `76dcbd` |
 | 17.1 | Medical City Arlington | [New Grad Nurse Residency HCA Healthcare - Arlington, TX](https://dejobs.org/arlington-tx/new-grad-nurse-residency/BAF740E09E7444F3BAB71E434242C2A7/job/) |  | 🆕 (#63) | Dec 29 2026 | `d93c61` |
 | 18.6 | AdventHealth (Texas Health Huguley) | [Fort Worth, TX Heritage Nurse Residency FALL](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site/job/HU-TEXAS-HUGULEY-MEM-MED-CNTR/Fort-Worth--TX-Heritage-Nurse-Residency-FALL_R-0390418) |  | 🆕 | Oct 6 2026 | `6520b6` |
-| 22.1 | Medical City Las Colinas | [New Grad Nurse Residency Irving, TX](https://hcahealthcare.dejobs.org/irving-tx/new-grad-nurse-residency/12FD3BF80D4D4BC3AC8A67617C7FAEA3/job/) |  | 🆕 (#46) | Dec 29 2026 | `4fe79f` |
-| 22.1 | Medical City Las Colinas | [New Grad Nurse Residency HCA Healthcare - Irving, TX](https://dejobs.org/irving-tx/new-grad-nurse-residency/12FD3BF80D4D4BC3AC8A67617C7FAEA3/job/) |  | 🆕 (#60) | Dec 29 2026 | `19b25e` |
 | 23.1 | Medical City Lewisville | [New Grad Nurse Residency Lewisville, TX](https://hcahealthcare.dejobs.org/lewisville-tx/new-grad-nurse-residency/5EB78661404C4D4B960F9B399565F0EB/job/) |  | 🆕 (#50) | Dec 29 2026 | `dbdd73` |
 | 23.1 | Medical City Lewisville | [New Grad Nurse Residency HCA Healthcare - Lewisville, TX](https://dejobs.org/lewisville-tx/new-grad-nurse-residency/5EB78661404C4D4B960F9B399565F0EB/job/) |  | 🆕 (#64) | Dec 29 2026 | `b38ec0` |
 | 26.0 | Medical City Denton | [New Grad Nurse Residency Denton, TX](https://hcahealthcare.dejobs.org/denton-tx/new-grad-nurse-residency/E82CB7FA4BEE41BAB263EE6549802622/job/) |  | 🆕 (#51) | Dec 29 2026 | `209525` |
@@ -43,7 +41,6 @@ Open the link to check the cohort — these might fit.
 | 33.0 | Medical City Dallas | [New Grad Nurse Residency HCA Healthcare - Dallas, TX](https://dejobs.org/dallas-tx/new-grad-nurse-residency/0874166CBCBD4F74A79F9658C0FC9CEC/job/) |  | 🆕 (#57) | Dec 29 2026 | `ea6540` |
 | 34.9 | Medical City Plano | [New Grad RN Residency Plano, TX](https://hcahealthcare.dejobs.org/plano-tx/new-grad-rn-residency/A8A05B921E9C4C5088B4F0DA4112FD09/job/) |  | 🆕 (#45) | Dec 29 2026 | `f00f9c` |
 | 34.9 | Medical City Plano | [New Grad RN Residency HCA Healthcare - Plano, TX](https://dejobs.org/plano-tx/new-grad-rn-residency/A8A05B921E9C4C5088B4F0DA4112FD09/job/) |  | 🆕 (#59) | Dec 29 2026 | `4e41fd` |
-| 35.3 | Medical City Frisco | [New Grad Nurse Residency Frisco, TX](https://hcahealthcare.dejobs.org/frisco-tx/new-grad-nurse-residency/FB618C35CEC248F8922789FDD6937228/job/) |  | 🆕 (#52) | Dec 29 2026 | `83ce5b` |
 | 35.3 | Medical City Frisco | [New Grad Nurse Residency HCA Healthcare - Frisco, TX](https://dejobs.org/frisco-tx/new-grad-nurse-residency/FB618C35CEC248F8922789FDD6937228/job/) |  | 🆕 (#66) | Dec 29 2026 | `d7ad3b` |
 | 45.3 | Medical City McKinney | [New Grad RN Residency Mckinney, TX](https://hcahealthcare.dejobs.org/mckinney-tx/new-grad-rn-residency/645C0E8CBFE14E56AD4E54E08A4CD63C/job/) |  | 🆕 (#44) | Dec 29 2026 | `460014` |
 | 45.3 | Medical City McKinney | [New Grad RN Residency HCA Healthcare - Mckinney, TX](https://dejobs.org/mckinney-tx/new-grad-rn-residency/645C0E8CBFE14E56AD4E54E08A4CD63C/job/) |  | 🆕 (#58) | Dec 29 2026 | `0a1f90` |
@@ -202,23 +199,23 @@ Every page that gets checked. ❌ rows usually mean the website moved the page �
 
 | Status | Source | Last checked | Found | Note |
 |---|---|---|---:|---|
-| ✅ | [Baylor Scott & White Health — bsw-students-graduates](https://jobs.bswhealth.com/us/en/students-graduates) | Dec 31 2026 12:46 AM | 7 | via http · says open |
-| ✅ | [Baylor Scott & White Health — bsw-search-residency](https://jobs.bswhealth.com/us/en/search-results?keywords=graduate%20nurse%20residency) | Dec 31 2026 12:46 AM | 0 | via browser |
-| ✅ | [Cook Children's — cook-nurse-residency](https://cookchildrens.org/healthcare-professionals/nursing/nurse-residency-program) | Dec 31 2026 12:46 AM | 5 | via http · says open |
-| ✅ | [JPS Health Network — jps-nurse-residency](https://jpshealthnet.org/node/1188) | Dec 31 2026 12:46 AM | 0 | via http · says open |
-| ✅ | [JPS Health Network — jps-nurse-residency-application](https://jpshealthnet.org/node/1241) | Dec 31 2026 12:46 AM | 11 | via http · says open |
-| ✅ | [Job aggregators (all DFW) — dejobs-dallas](https://dejobs.org/jobs/?q=nurse+residency&location=Dallas%2C+TX&sort=date) | Dec 31 2026 12:46 AM | 2 | via browser |
-| ✅ | [Job aggregators (all DFW) — dejobs-fort-worth](https://dejobs.org/jobs/?q=nurse+residency&location=Fort+Worth%2C+TX&sort=date) | Dec 31 2026 12:46 AM | 2 | via browser |
-| ✅ | [Job aggregators (all DFW) — dejobs-new-grad-texas](https://dejobs.org/jobs/?q=new+grad+residency&location=Texas&sort=date) | Dec 31 2026 12:46 AM | 10 | via browser |
-| ✅ | [Medical City Healthcare (HCA) — hca-dejobs-new-grad](https://hcahealthcare.dejobs.org/jobs/?q=new+grad&location=Texas&sort=date) | Dec 31 2026 12:46 AM | 9 | via browser |
-| ✅ | [Methodist Health System — methodist-nurse-residency](https://www.methodisthealthsystem.org/careers/nurse-residency) | Dec 31 2026 12:46 AM | 1 | via http |
-| ✅ | [Texas Health Resources — thr-gn-residency-search](https://jobs.texashealth.org/listjobs/?keyword=(GN%20OR%20%22Graduate%20Nurse%22)%20AND%20Residency&category=RN%2FRegistered%20Nurse) | Dec 31 2026 12:46 AM | 0 | via browser |
-| ✅ | [AdventHealth — adventhealth-workday](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site) | Dec 30 2026 2:18 PM | 1 | via api |
-| ✅ | [Children's Health — childrens-nurse-residency](https://www.childrens.com/for-healthcare-professionals/education-training/nurse-residency) | Dec 30 2026 2:18 PM | 1 | via http · says open |
-| ✅ | [Parkland Health — parkland-bridge-program](https://www.parklandhealth.org/the-bridge-nurse-residency-program) | Dec 30 2026 2:18 PM | 0 | via http · says open |
-| ✅ | [Parkland Health — parkland-workday](https://wd12.myworkdaysite.com/en-US/recruiting/parklandhospital/Parkland_Careers) | Dec 30 2026 2:18 PM | 0 | via api |
-| ✅ | [UT Southwestern Medical Center — utsw-nursing-residency](https://jobs.utsouthwestern.edu/nursing-residency/) | Dec 30 2026 2:18 PM | 10 | via http |
+| ✅ | [Baylor Scott & White Health — bsw-students-graduates](https://jobs.bswhealth.com/us/en/students-graduates) | Dec 31 2026 11:19 AM | 7 | via http · says open |
+| ✅ | [Baylor Scott & White Health — bsw-search-residency](https://jobs.bswhealth.com/us/en/search-results?keywords=graduate%20nurse%20residency) | Dec 31 2026 11:19 AM | 0 | via browser |
+| ✅ | [Cook Children's — cook-nurse-residency](https://cookchildrens.org/healthcare-professionals/nursing/nurse-residency-program) | Dec 31 2026 11:19 AM | 5 | via http · says open |
+| ✅ | [JPS Health Network — jps-nurse-residency](https://jpshealthnet.org/node/1188) | Dec 31 2026 11:19 AM | 0 | via http · says open |
+| ✅ | [JPS Health Network — jps-nurse-residency-application](https://jpshealthnet.org/node/1241) | Dec 31 2026 11:19 AM | 11 | via http · says open |
+| ✅ | [Job aggregators (all DFW) — dejobs-dallas](https://dejobs.org/jobs/?q=nurse+residency&location=Dallas%2C+TX&sort=date) | Dec 31 2026 11:19 AM | 2 | via browser |
+| ✅ | [Job aggregators (all DFW) — dejobs-fort-worth](https://dejobs.org/jobs/?q=nurse+residency&location=Fort+Worth%2C+TX&sort=date) | Dec 31 2026 11:19 AM | 2 | via browser |
+| ✅ | [Job aggregators (all DFW) — dejobs-new-grad-texas](https://dejobs.org/jobs/?q=new+grad+residency&location=Texas&sort=date) | Dec 31 2026 11:19 AM | 10 | via browser |
+| ✅ | [Medical City Healthcare (HCA) — hca-dejobs-new-grad](https://hcahealthcare.dejobs.org/jobs/?q=new+grad&location=Texas&sort=date) | Dec 31 2026 11:19 AM | 9 | via browser |
+| ✅ | [Methodist Health System — methodist-nurse-residency](https://www.methodisthealthsystem.org/careers/nurse-residency) | Dec 31 2026 11:19 AM | 1 | via http |
+| ✅ | [Texas Health Resources — thr-gn-residency-search](https://jobs.texashealth.org/listjobs/?keyword=(GN%20OR%20%22Graduate%20Nurse%22)%20AND%20Residency&category=RN%2FRegistered%20Nurse) | Dec 31 2026 11:19 AM | 0 | via browser |
+| ✅ | [AdventHealth — adventhealth-workday](https://adventhealth.wd12.myworkdayjobs.com/en-US/AH_External_Career_Site) | Dec 31 2026 11:19 AM | 1 | via api |
+| ✅ | [Children's Health — childrens-nurse-residency](https://www.childrens.com/for-healthcare-professionals/education-training/nurse-residency) | Dec 31 2026 11:19 AM | 1 | via http · says open |
+| ✅ | [Parkland Health — parkland-bridge-program](https://www.parklandhealth.org/the-bridge-nurse-residency-program) | Dec 31 2026 11:19 AM | 0 | via http · says open |
+| ✅ | [Parkland Health — parkland-workday](https://wd12.myworkdaysite.com/en-US/recruiting/parklandhospital/Parkland_Careers) | Dec 31 2026 11:19 AM | 0 | via api |
+| ✅ | [UT Southwestern Medical Center — utsw-nursing-residency](https://jobs.utsouthwestern.edu/nursing-residency/) | Dec 31 2026 11:19 AM | 10 | via http |
 | ✅ | [VA North Texas Health Care System — va-pbrnr](https://www.va.gov/north-texas-health-care/work-with-us/internships-and-fellowships/post-baccalaureate-registered-nurse-residency-program/) | Dec 30 2026 5:45 PM | 0 | via http |
 | ✅ | [VA North Texas Health Care System — usajobs-nurse-residency-dallas](https://www.usajobs.gov/search/results/?k=nurse%20residency&l=Dallas%2C%20Texas) | Dec 30 2026 5:45 PM | 0 | via browser |
 
-_Generated Dec 31 2026 12:47 AM Central._
+_Generated Dec 31 2026 11:20 AM Central._
